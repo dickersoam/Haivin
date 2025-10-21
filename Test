@@ -1,0 +1,8 @@
+# Add GitHub remote
+git remote add origin https://github.com/dickersoam/Haivin_app.git
+
+# Verify remote was added
+git remote -v
+
+# Push your code to GitHub
+git push -u origin main
